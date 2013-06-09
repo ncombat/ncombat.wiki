@@ -10,7 +10,7 @@ Will add as rules are identified in text.
 - User disconnected when ship destroyed
 
 
-# User interface =
+# User interface 
 
 - User sees single screen consisting of
   **  Game Messages
