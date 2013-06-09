@@ -1,1 +1,1 @@
-1. Useful for http://trentm.com/2012/03/google-code-to-github.html
+1. Useful tips http://trentm.com/2012/03/google-code-to-github.html
