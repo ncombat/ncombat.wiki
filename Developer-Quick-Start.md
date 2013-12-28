@@ -1,5 +1,3 @@
-# Developer Quick Start
-
 # Introduction
 
 After returning to this project after a long absence, I realized I didn't remember how things worked.  I created this page to jog my memory, for this time and the next time and ...
@@ -41,3 +39,6 @@ ncombat is packaged as a Java EE web application.
 - The `GameServer` bean:
 - Initializes the state of the game on construction.
 - On `start()`, a timer is started that calls `runGameCycle()` periodically, i.e. every second (as of this writing).
+
+# main web page
+- The index.html
