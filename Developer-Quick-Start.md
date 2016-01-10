@@ -38,7 +38,7 @@ ncombat ...
   - First priority is a `BeanNameViewResolver`.  This processes JSON requests.
   - Second priority is an `InternalResourceViewResolver`, which renders `/WEB-INF/jsp/`*{view name}*`.jsp`.
 
-# Startup Sequence
+# Server Startup Sequence
 
 - The Spring `ContextLoaderListener` instantiates the root `WebApplicationContext`.  
 - The root context instantiates the `GameManager` bean.
@@ -51,5 +51,23 @@ ncombat ...
   - Initializes the state of the game on construction.
   - On `start()` (called by `GameManager`), a timer is started that calls `runGameCycle()` periodically, i.e. every second (as of this writing).
 
-# main web page
-- The index.html
+# Player Startup Sequence
+
+- The web entry point is `ncombat/game.do` .
+- `GameController` method `game()` forwards to `ncombat.jsp` .
+- `ncombat.jsp:`
+  - Loads jQuery.
+  - Loads the teletype simulator (from `teletype.js`).
+  - Starts a timer that invokes `gamePing.json` asynchronously every 30 seconds.
+  - Presents the user interface.
+  - Calls `start()` on the teletype simulator.
+  - Loads the instructions from `html/content/docs/COMINFO.txt` into the DOM.
+  - Performs an AJAX post to `gameJoin.json` to introduce the user to the server.
+- `GameController` method `gameJoin()`:
+  - Creates an HTTP session.
+  - Displays the startup message.
+  - Returns an AJAX response
+    - The prompt will request the user's name.
+    - The URL for the response with the user's name is set to `gameLogin.json`.
+
+# Ping
