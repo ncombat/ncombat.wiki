@@ -5,7 +5,8 @@ This page list
 
 |Feature|Feature Summary|Feature Capabilities|Status|Notes|
 |---|---|---|---|---|
-|1. Monitor Mode (not implemented)|Special role for limited user group|start & stop server, send special messages and boot players.|not implemented||
+|Monitor Mode (not implemented)|Special role for limited user group|start & stop server, send special messages and boot players.|not implemented||
+|Disconnect|If a person disconnect, the person who hit them last gets the hung-up persons power and credit for killing that ship. Therefore, disconnect can no longer deprive some worthy soul of a kill and energy||?|
 |2. Command interface (implemented)|allow entry of chained text commands||implemented|
 |A command|Accelerate ship.|Ax,y accelerate from -5 to 5 km/sec^2 (x) from 0 to 300 seconds of acceleration (y). 	Ex: A2,30 accelerate at 2 km/sec^2 for 30 seconds. Final speed = acceleration * time of acceleration. Negative values of acceleration allow you to go in reverse.One km/sec^2 acceleration costs 50 energy units|implemented||
 |B command|toggles brief mode on and off. When it is on, it deletes headers to speed printout.|toggles brief mode on and off. When it is on, it deletes headers to speed printout.|implemented||
@@ -29,4 +30,3 @@ This page list
 |STOP command|destructs ship and logs you off game, but only if you are at least 30000 away from the nearest ship||implemented||
 |Vx command|track ship x||implemented||
 |Z command|zero power on both shield. Useful utility command to help conserve ships energy||implemented||
-|Disconnect|If a person disconnect, the person who hit them last gets the hung-up persons power and credit for killing that ship. Therefore, disconnect can no longer deprive some worthy soul of a kill and energy||?|
