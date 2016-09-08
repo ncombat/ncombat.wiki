@@ -11,3 +11,4 @@ This page list
 |4. Command interface (implemented)|allow entry of chained text commands|multiple commands on one line|implemented|
 |5. Command interface (implemented)|allow entry of chained text commands|multiple commands on one line|implemented|
 |6. Command interface (implemented)|allow entry of chained text commands|multiple commands on one line|implemented|
+
