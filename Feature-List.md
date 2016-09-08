@@ -29,4 +29,4 @@ This page list
 |STOP command|destructs ship and logs you off game, but only if you are at least 30000 away from the nearest ship||implemented||
 |Vx command|track ship x||implemented||
 |Z command|zero power on both shield. Useful utility command to help conserve ships energy||implemented||
-|Disconnect|If a person hangs up the phone, the person who hit them last gets the hung-up persons power and credit for killing that ship. Therefore, hanging up the phone can no longer deprive some worthy soul of a kill and energy||implemented|
+|Disconnect|If a person disconnect, the person who hit them last gets the hung-up persons power and credit for killing that ship. Therefore, disconnect can no longer deprive some worthy soul of a kill and energy||?|
