@@ -7,10 +7,6 @@ This page list
 |---|---|---|---|---|
 |1. Monitor Mode (not implemented)|Special role for limited user group|start & stop server, send special messages and boot players.|
 |2. Command interface (implemented)|allow entry of chained text commands|multiple commands on one line|implemented|
-|3. Command interface (implemented)|allow entry of chained text commands|multiple commands on one line|implemented|
-|4. Command interface (implemented)|allow entry of chained text commands|multiple commands on one line|implemented|
-|5. Command interface (implemented)|allow entry of chained text commands|multiple commands on one line|implemented|
-|6. Command interface (implemented)|allow entry of chained text commands|multiple commands on one line|implemented|
 |A command|Accelerate ship.|allow entry of chained text commands|multiple commands on one line|implemented| 
 |B command|toggles brief mode on and off. When it is on, it deletes headers to speed printout.|allow entry of chained text commands|multiple commands on one line|implemented|
 |E command|send messages. After issuing E command, program asks you to enter a message. |allow entry of chained text commands|multiple commands on one line|implemented|
