@@ -11,9 +11,15 @@ This page list
 |B command|toggles brief mode on and off. When it is on, it deletes headers to speed printout.|toggles brief mode on and off. When it is on, it deletes headers to speed printout.|implemented||
 |E command|send messages. After issuing E command, program asks you to enter a message. ||implemented||
 |F command|full power to both shields.|Faster than doing S1,25S2,25 to put power on shields.|implemented||
-|G command|gravimetric sensor range adjustment||implemented||
+|G command|gravimetric sensor range adjustment|When signing on, sensor range is 30000 KM. This command allows a player to alter the time it takes for status printout on ships.|implemented||
 |H command|gives a brief list of commmands||implemented||
 |I command|intelligence command. IX,Y here are the subcommands||implemented||
+|I1|Print rotation and speed to attain a parallel course with ship n.||implemented||
+|I2|Find range and azimuth to center of combat zone. Ex: I2 prints AZ: 0180 RNG: 27034 TO CENTER.||implemented||
+|I3|Print out commander's name, terminal number, user number and kills of ships presently on. EX: I3,2 would give data on ship 2 only. I3 would print data on all ships.||implemented||
+|I4|List of last 30 users giving ship, status, kills made, terminal number, usernumber, time on, time off and commanders name. STATUS:  = Still playing, HNG = Ship hung up his phone. LPR = Ship lost all power. DGN = Ship destroyed by gorn base n. DDS = Ship self-destructed. PUR = Ship was purged by a monitor.||implemented||
+|I5|Map option. Prints map of area out to sensor range (15 * 15 size). Sx = ship x, Gx = Gorn x, **  two or more ships within square. Zero degrees is straight up, negative degrees left and positive degrees righthand side.||implemented||
+|I6|Prints damage on, azimuth to and range to gorn bases still on, if within range set by G command or +/- 15 degrees azimuth.||implemented||
 |L command|fire lasers||implemented||
 |M command|fire missile||implemented||
 |N command|null command||implemented||
