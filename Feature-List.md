@@ -18,7 +18,7 @@ This page list
 |M command|fire missile||implemented||
 |N command|null command||implemented||
 |P command|distribute repair rate between two shields and ship||implemented||
-|R command|rotate ship|allow entry of chained text commands|implemented||
+|R command|rotate ship||implemented||
 |S command|individual shield power adjustment. Sx,y from 0 to 25 power/sec||implemented||
 |STOP command|destructs ship and logs you off game, but only if you are at least 30000 away from the nearest ship||implemented||
 |Vx command|track ship x||implemented||
