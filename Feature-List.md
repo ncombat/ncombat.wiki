@@ -10,7 +10,7 @@ This page list
 |A command|Accelerate ship.|Ax,y accelerate from -5 to 5 km/sec^2 (x) from 0 to 300 seconds of acceleration (y). 	Ex: A2,30 accelerate at 2 km/sec^2 for 30 seconds. Final speed = acceleration * time of acceleration. Negative values of acceleration allow you to go in reverse.One km/sec^2 acceleration costs 50 energy units|implemented||
 |B command|toggles brief mode on and off. When it is on, it deletes headers to speed printout.|toggles brief mode on and off. When it is on, it deletes headers to speed printout.|implemented||
 |E command|send messages. After issuing E command, program asks you to enter a message. ||implemented||
-|F command|full power to both shields. Faster than doing S1,25S2,25 to put power on shields.|Faster than doing S1,25S2,25 to put power on shields.|implemented||
+|F command|full power to both shields.|Faster than doing S1,25S2,25 to put power on shields.|implemented||
 |G command|gravimetric sensor range adjustment||implemented||
 |H command|gives a brief list of commmands||implemented||
 |I command|intelligence command. IX,Y here are the subcommands||implemented||
