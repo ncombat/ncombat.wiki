@@ -71,3 +71,15 @@ ncombat ...
     - The URL for the response with the user's name is set to `gameLogin.json`.
 
 # Ping
+
+- On startup, `ncombat.jsp` starts a timer that invokes `gamePing.json` asynchronously every 30 seconds.
+- `GameController.gamePing()` processes the response:
+  - Results are returned using JSON defined by the Java classes `GameStatusModel` and `GameStatus`.
+  - Error conditions are checked
+    - On failure, if any, the AJAX call returns to the UI with `success = false` in the JSON.  
+    - **As I write this, I see no processing for the `success` flag in `ncombat.jsp`.  This might be a bug, and should be investigated.**
+    - Conditions checked:
+      - Session must exist.
+      - `Combatant` must exist.  The session property `COMBATANT_ID` is used to check this against the record maintained by the Java `GameManager` class.
+      - The combatant must be alive.  If this is not the case, `alive = false` is returned to the UI, causing it to close the command console and announce end of game.
+    - If all is well, `Combatant.lastContactTime` is populated with the current system time to indicate a successful ping and the AJAX call returns with `success = true`.
