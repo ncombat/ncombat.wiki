@@ -4,12 +4,12 @@ After returning to ncombat after a long absence, I realized I didn't remember ho
 
 # Web Application
 
-ncombat ...
+Ncombat ...
 
 - is packaged as a Java EE web application.
 - is built by Maven
 - can be imported to Eclipse as an "Exising Maven project."
-- can be launched with Eclipse using a standard, unmodified Tomcat server.
+- can be launched within Eclipse using a standard, unmodified Tomcat server.
 
 # Spring Web MVC
 
@@ -64,12 +64,14 @@ ncombat ...
 
 # Game Join
 
+The Game Join operation is intended to introduce a new player to the server.  When all goes well, an HTTP session is created for the user, the welcome message is displayed, and the new player is prompted to enter his name.
+
 -  The web entry point is `gameJoin.json`.
 - `GameController` method `gameJoin()`:
   - Creates an HTTP session, if necessary.
   - Checks if a `Combatant` already exists for this session.  If it does, it probably happened because the user hit refresh in the middle of a game.  In that case, an AJAX response is returned here to return the user to the command cycle (see [Game Login](#game-login)).
   - Displays the startup message.
-  - Returns an AJAX response
+  - Returns an AJAX response.
     - The prompt will request the user's name.
     - The URL for the response with the user's name is set to `gameLogin.json`.
 
