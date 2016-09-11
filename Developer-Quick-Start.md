@@ -42,33 +42,46 @@ ncombat ...
 
 - The Spring `ContextLoaderListener` instantiates the root `WebApplicationContext`.  
 - The root context instantiates the `GameManager` bean.
-
 - The `GameManager` bean:
   - Instantiates the master combatants map, which includes all combatants from all games.
   - Creates a new `GameServer` and starts it.
-
 - The `GameServer` bean:
   - Initializes the state of the game on construction.
   - On `start()` (called by `GameManager`), a timer is started that calls `runGameCycle()` periodically, i.e. every second (as of this writing).
 
 # Player Startup Sequence
 
-- The web entry point is `ncombat/game.do` .
-- `GameController` method `game()` forwards to `ncombat.jsp` .
+- The web entry point is `game.do`.
+- `GameController` method `game()` forwards to `ncombat.jsp`.
 - `ncombat.jsp:`
   - Loads jQuery.
   - Loads the teletype simulator (from `teletype.js`).
-  - Starts a timer that invokes `gamePing.json` asynchronously every 30 seconds.
+  - Starts a timer that invokes `gamePing.json` asynchronously every 30 seconds (see [Ping](#ping)).
   - Presents the user interface.
   - Calls `start()` on the teletype simulator.
   - Loads the instructions from `html/content/docs/COMINFO.txt` into the DOM.
-  - Performs an AJAX post to `gameJoin.json` to introduce the user to the server.
+  - Performs an AJAX post to `gameJoin.json` to introduce the user to the server (see [Game Join](#game-join)).
+
+# Game Join
+
+-  The web entry point is `gameJoin.json`.
 - `GameController` method `gameJoin()`:
-  - Creates an HTTP session.
+  - Creates an HTTP session, if necessary.
+  - Checks if a `Combatant` already exists for this session.  If it does, it probably happened because the user hit refresh in the middle of a game.  In that case, an AJAX response is returned here to return the user to the command cycle (see [Game Login](#game-login)).
   - Displays the startup message.
   - Returns an AJAX response
     - The prompt will request the user's name.
     - The URL for the response with the user's name is set to `gameLogin.json`.
+
+# Game Login
+- The web entry point is `gameJoin.json`.
+- `GameController` method `gameLogin()`:
+
+
+# Game Commands
+- The web entry point is `ncombat/gameCommands.json`.
+
+
 
 # Ping
 
