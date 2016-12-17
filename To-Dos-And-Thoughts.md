@@ -7,10 +7,10 @@
 - Store the last time each ship/Gorn/bot/... went through the command cycle.
 - Provide a means of recording that engines are now useless.
 - Establish a set of unit tests for
--- Command stack processing
--- Ship update behavior
--- Gorns
--- Bots (separate from Gorns, not in original game)
+    - Command stack processing
+    - Ship update behavior
+    - Gorns
+    - Bots (separate from Gorns, not in original game)
 
 
 # Random Thoughts
