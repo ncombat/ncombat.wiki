@@ -6,10 +6,9 @@ After returning to ncombat after a long absence, I realized I didn't remember ho
 
 Ncombat ...
 
-- is packaged as a Java EE web application.
-- is built by Maven
+- is packaged as a Spring Boot application, built by Maven
 - can be imported to Eclipse as an "Exising Maven project."
-- can be launched within Eclipse using a standard, unmodified Tomcat server.
+- after running mvn clean install, can be launched standalone using Spring Boot's built-in server with java -jar /path/to/jar
 
 # Spring Web MVC
 
